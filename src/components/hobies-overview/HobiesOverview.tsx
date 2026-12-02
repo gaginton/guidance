@@ -24,7 +24,7 @@ function HobbiesOverview() {
                     </a>.
                 </li>
                 <li>I wake early to train, walk my dog.</li>
-                <li>I love travel, philosophy and tech conferences.</li>
+                <li>I love travel, philosophy and movies.</li>
                 <li>I am a music fan.{' '}
                     <a
                         href="https://soundcloud.com/guyandrew"
