@@ -299,3 +299,25 @@ ul.column {
   margin-left: -12px;
   margin-top: -12px;
 }
+/* Hero: on desktop, title on the left and contact buttons on the right.
+   Phones keep the stacked, centered layout. */
+@media (min-width: 768px) {
+  .hero {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 2rem;
+    padding: 0 2rem 40px;
+  }
+
+  .hero .title {
+    text-align: left;
+    margin: 20px 0;
+  }
+
+  .hero .connect-buttons {
+    justify-content: flex-end !important;
+    gap: 1.5rem;
+    padding-bottom: 0;
+  }
+}

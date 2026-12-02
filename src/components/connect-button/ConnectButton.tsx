@@ -7,7 +7,7 @@ const EMAIL_HREF =
 
 function ConnectButton() {
     return (
-        <div className="container space-evenly pad-bottom">
+        <div className="container space-evenly pad-bottom connect-buttons">
             <Button className="connect-btn" variant="outline-dark" size="lg" href={EMAIL_HREF}>
                 Email Me
             </Button>

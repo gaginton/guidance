@@ -21,8 +21,10 @@ const App = ({ aboutMeText }: HomeProps) => (
   <div className="App">
     <NavbarComponent />
     <Main>
-      <Title />
-      <ConnectButton />
+      <div className="hero">
+        <Title />
+        <ConnectButton />
+      </div>
       <Divider >Game: 2 Truths and 1 Goal</Divider>
       <TwoTruthsAndAGoal />
       <Divider >Objectives</Divider>
