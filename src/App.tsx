@@ -21,7 +21,7 @@ const App = ({ aboutMeText }: HomeProps) => (
   <div className="App">
     <NavbarComponent />
     <Main>
-      <div className="hero">
+      <div className="hero container">
         <Title />
         <ConnectButton />
       </div>

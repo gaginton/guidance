@@ -1,9 +1,10 @@
 import React from 'react';
-import { Nav, Navbar, Dropdown, DropdownButton } from 'react-bootstrap';
+import { Container, Nav, Navbar, Dropdown, DropdownButton } from 'react-bootstrap';
 
 function NavbarComponent() {
     return (
         <Navbar collapseOnSelect style={{ background: "#DFA4C1", color: "white" }} fixed="top">
+            <Container>
             <Navbar.Toggle aria-controls="navbarScroll" />
             <Navbar.Collapse id="navbarScroll">
 
@@ -22,6 +23,7 @@ function NavbarComponent() {
                     </DropdownButton>
                 </Nav>
             </Navbar.Collapse>
+            </Container>
         </Navbar>
     );
 }

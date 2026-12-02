@@ -20,9 +20,6 @@ nav.navbar {
   padding-bottom: 0.5rem;
 }
 
-.navbar .navbar-nav {
-  padding-left: 1rem;
-}
 
 .navbar .dropdown-toggle {
   display: inline-flex;
@@ -299,27 +296,44 @@ ul.column {
   margin-left: -12px;
   margin-top: -12px;
 }
-/* Hero: on desktop, title on the left and contact buttons on the right.
-   Phones keep the stacked, centered layout. */
+/* Hero: uses Bootstrap's .container width so its edges line up with the
+   section dividers below. Phones: stacked and centered. Desktop: title on
+   the left, contact buttons stacked on the right. */
+.hero {
+  flex-direction: column;
+  padding-top: 24px;
+}
+
+.hero .connect-buttons {
+  width: 100%;
+  max-width: none;
+  margin: 0;
+  padding-left: 0;
+  padding-right: 0;
+}
+
 @media (min-width: 768px) {
   .hero {
-    display: flex;
-    align-items: center;
+    flex-direction: row;
+    flex-wrap: nowrap;
     justify-content: space-between;
     gap: 2rem;
-    padding: 0 2rem 40px;
+    padding-top: 40px;
+    padding-bottom: 40px;
   }
 
   .hero .title {
     flex-shrink: 0;
     white-space: nowrap;
     text-align: left;
-    margin: 20px 0;
+    margin: 0;
   }
 
   .hero .connect-buttons {
-    justify-content: flex-end !important;
-    gap: 1.5rem;
+    width: auto;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0.75rem;
     padding-bottom: 0;
   }
 }
