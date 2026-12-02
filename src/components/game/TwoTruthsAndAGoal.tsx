@@ -62,7 +62,7 @@ export default function TwoTruthsAndAGoal() {
     return (
         <div className="two-truths-container pad-bottom pad-top">
             <p className="game-title pad-bottom">
-                Two of these are true. One is a goal.
+                Two are true. One is a goal.
                 <br />Can you spot the <span style={{ color: '#2e7d32' }}>goal</span>?
             </p>
 
