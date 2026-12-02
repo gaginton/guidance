@@ -161,6 +161,8 @@ span.vertical-timeline-element-date {
 
 /* Buttons */
 .button {
+  display: inline-block;
+  margin-top: 0.25em;
   text-decoration: none;
   padding: 0.5em 1em;
   border-radius: 5px;

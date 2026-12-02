@@ -76,39 +76,41 @@
     letter-spacing: 0.05em;
 }
 
-.game-result {
-    margin-top: 24px;
-    min-height: 100px;
+.statements-container.leaving .statement-card {
+    animation: none;
+    opacity: 0;
+    transition: opacity 0.3s ease;
 }
 
-.game-result p {
-    font-size: 20px;
-    font-weight: bold;
-    margin-bottom: 12px;
-}
-
-.game-result .win {
-    color: #1b5e20;
-}
-
-.game-result .lose {
-    color: #8e1c1c;
-}
-
-.next-round {
-    font: inherit;
+/* Result snackbar: slides up from the bottom, then fades away
+   as the next round loads. */
+.snackbar {
+    position: fixed;
+    left: 50%;
+    bottom: 24px;
+    z-index: 1050;
+    max-width: calc(100% - 32px);
+    padding: 12px 24px;
+    border-radius: 999px;
+    color: white;
     font-size: 18px;
     font-weight: bold;
-    padding: 0.5em 1.25em;
-    border: 2px solid #A84F7A;
-    border-radius: 8px;
-    background: white;
-    color: #A84F7A;
-    cursor: pointer;
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.25);
+    opacity: 0;
+    transform: translate(-50%, 16px);
+    transition: opacity 0.3s ease, transform 0.3s ease;
+    pointer-events: none;
 }
 
-.next-round:hover,
-.next-round:focus-visible {
-    background: #A84F7A;
-    color: white;
+.snackbar.show {
+    opacity: 1;
+    transform: translate(-50%, 0);
+}
+
+.snackbar.win {
+    background: #2e7d32;
+}
+
+.snackbar.lose {
+    background: #c62828;
 }
