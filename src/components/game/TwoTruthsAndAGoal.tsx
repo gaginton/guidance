@@ -4,7 +4,7 @@ import statementsList, { Statement } from './statementsList';
 
 // How long the revealed answers stay up before the cards fade out,
 // and how long that fade takes before the next round appears.
-const REVEAL_MS = 1200;
+const REVEAL_MS = 2200;
 const FADE_OUT_MS = 300;
 
 type Snackbar = { text: string; kind: 'win' | 'lose' };
