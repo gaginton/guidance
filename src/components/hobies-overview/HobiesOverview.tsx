@@ -14,6 +14,15 @@ function HobbiesOverview() {
                     </a>
                     &nbsp;
                 </li>
+                <li>I write about everything on my blog,{' '}
+                    <a
+                        href="https://kingchill.com/"
+                        className='link-text bold'
+                        target="_blank"
+                        rel="noopener noreferrer"
+                    >KingChill.com
+                    </a>.
+                </li>
                 <li>I wake early to train, walk my dog.</li>
                 <li>I love travel, philosophy and tech conferences.</li>
                 <li>I am a music fan.{' '}
@@ -31,6 +40,15 @@ function HobbiesOverview() {
                 </li>
             </ul>
             <ul className='column'>
+                <li>I write for{' '}
+                    <a
+                        href="https://blogs.timesofisrael.com/author/guy-ginton/"
+                        className='link-text bold'
+                        target="_blank"
+                        rel="noopener noreferrer"
+                    >The Times of Israel
+                    </a>.
+                </li>
                 <li>I read extensively about STEM.</li>
                 <li>I love{' '}
                     <a
