@@ -20,12 +20,34 @@ nav.navbar {
   padding-bottom: 0.5rem;
 }
 
-.navbar-brand {
+.navbar .nav {
   padding-left: 1rem;
 }
 
 .navbar .dropdown-toggle {
+  display: inline-flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
   padding: 0.5rem 1rem;
+}
+
+.projects-toggle-label {
+  display: inline-grid;
+  text-align: left;
+}
+
+.projects-toggle-label > span {
+  grid-area: 1 / 1;
+}
+
+.projects-toggle-label .reserve {
+  visibility: hidden;
+}
+
+/* Menu matches the toggle button's width. */
+.navbar .dropdown-menu {
+  min-width: 100%;
 }
 
 
