@@ -1,14 +1,23 @@
 let timelineElements = [
     {
-        id: 11,
-        title: "Technical Support",
+        id: 13,
+        title: "Independent Consultant: Web & Technical Projects",
         location: "Tel Aviv, Israel",
         description:
-            "Stealth position in cyber security company.",
-        date: "April 2025 - Present",
+            "Build and restructure websites, maintain ongoing client sites, and take on technical support and writing projects, including contract work for a cybersecurity company. I also teach customer success, support and Zendesk skills.",
+        date: "2024 - Present",
         icon: "work",
         buttonText: "My blog",
         link: "https://kingchill.com/"
+    },
+    {
+        id: 12,
+        title: "SuperFunnel: Support Engineer",
+        location: "Tel Aviv, Israel",
+        description:
+            "Third hire and sole owner of onboarding, support and customer success at an early-stage SaaS startup. Debugged funnels, tracking and integrations, and built AI workflows that flag churn risks and upsell opportunities.",
+        date: "May 2026 - Nov 2026",
+        icon: "work"
     },
     {
         id: 10,
@@ -26,8 +35,8 @@ let timelineElements = [
         title: "Base: Technical Support Lead",
         location: "Kfar Saba, Israel",
         description:
-            "Managed client relations and all support issues. Built knowledge base, troubleshoot guides, procedures, automation to facilitate quicker ticket turnaround. Assisted with technical design and proofreading.",
-        date: "Feb 2022 - April 2025",
+            "Led support and implementations for DNS, email, SSO and Salesforce integrations. Handled escalations with R&D, mentored Tier 1 support and wrote 100+ knowledge-base articles.",
+        date: "Feb 2022 - May 2026",
         icon: "work",
         buttonText: "Company",
         link: "https://base.ai/"
@@ -37,7 +46,7 @@ let timelineElements = [
         title: "KeepOlim: Web Manager",
         location: "Israel",
         description:
-            "I manage the website for KeepOlim, a nonprofit that helps immigrants integrate into Israel. I managed 3 interns who assisted with content management, including social media.",
+            "Volunteer tech lead for a nonprofit helping immigrants integrate into Israel. I run the website, forms and email systems and mentor interns.",
         date: "Jan 2023 - Present",
         icon: "work",
         buttonText: "KeepOlim",
@@ -48,7 +57,7 @@ let timelineElements = [
         title: "Jeeng: Full Stack Developer",
         location: "Tel Aviv, Israel",
         description:
-            "I was an intern at Jeeng, then asked to be their first developer after Jeeng raised funds. Worked with Vue.js, GraphQL, BigQuery, PostgreSQL and memSQL (Single Store). Wrote unit tests with Mocha and Chai. Greatly involved with data management, cost reductions and overseeing schema changes. Previously used Hitachi's Pentaho platform, later Google Data Studio and Looker, to visualize data.",
+            "Came back as Jeeng's first developer after they raised funds. Built Vue, Node.js and GraphQL features, dug into customer data with SQL and Looker, and handled customer calls and escalations.",
         date: "Dec 2019 - Jan 2022",
         icon: "work",
         buttonText: "Company",
@@ -59,7 +68,7 @@ let timelineElements = [
         title: "OpenWeb: Technical Support Engineer",
         location: "Tel Aviv, Israel",
         description:
-            "Built a Chrome extension (vanilla JS) to grab elements from the DOM, to easily debug web integration. Helped account managers and clients answer technical questions. Assisted in QA and infrastructure rollouts. Created test pages.",
+            "Supported publishers with integration issues. Built a Chrome extension that checked embedded components by reading the DOM, used internally for 5+ years.",
         date: "Apr 2019 - Dec 2019",
         icon: "work",
         buttonText: "Company",
@@ -70,7 +79,7 @@ let timelineElements = [
         title: "Jeeng: Full Stack Developer",
         location: "Tel Aviv, Israel",
         description:
-            "Wrote using Vue.js and Vuetify paired with Apollo, GraphQL and Node.js. Worked with push notifications through Firebase and FE tested with Cypress. Jeeng's software analyzes clients' data and matches relevant content to users.",
+            "Internship building Vue.js, GraphQL and Node.js features for an AdTech content platform, with Cypress front-end tests.",
         date: "Jan 2019 - Apr 2019",
         icon: "work",
     },
