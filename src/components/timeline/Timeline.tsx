@@ -26,12 +26,12 @@ function Timeline() {
                             date={element.date}
                             dateClassName="date"
                             iconStyle={isWorkIcon ? workIconStyles : schoolIconStyles}
-                            icon={<img src={isWorkIcon ? workIcon : schoolIcon} alt="timeline icon" />}
+                            icon={<img src={isWorkIcon ? workIcon : schoolIcon} alt="" />}
                         // iconOnClick={window.open(element.link, '_blank')}
                         >
                             <h3 className='vertical-timeline-element-title'>{element.title}</h3>
                             <h5 className='vertical-timeline-element-subtitle'>{element.location}</h5>
-                            <p id="description">{element.description}</p>
+                            <p className="description">{element.description}</p>
                             {showButton && (
                                 <a
                                     className={`button ${isWorkIcon ? "workButton" : "schoolButton"}`}

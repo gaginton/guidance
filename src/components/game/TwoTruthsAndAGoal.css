@@ -8,30 +8,24 @@
     gap: 20px;
     max-width: 500px;
     margin: 0 auto;
-    align-items: center;
-    justify-content: center;
+    padding: 0 10px;
+    align-items: stretch;
 }
 
 .statement-card {
-    min-width: 300px;
     width: 100%;
     padding: 15px 20px;
     border: 2px solid #DFA4C1;
     border-radius: 10px;
     cursor: pointer;
+    font: inherit;
     font-size: 20px;
+    color: inherit;
     background-color: white;
     transition: background-color 0.3s ease, color 0.3s ease, transform 0.2s ease;
     animation: fadeIn 0.5s forwards;
     opacity: 0;
     text-align: center;
-    position: relative;
-}
-
-@media (max-width: 400px) {
-    .statement-card {
-        width: 100%;
-    }
 }
 
 @keyframes fadeIn {
@@ -40,29 +34,81 @@
     }
 }
 
-.statement-card:hover {
-    transform: scale(1.2);
-    background-color: #f8f8f8;
+.statement-card:not(:disabled):hover,
+.statement-card:not(:disabled):focus-visible {
+    transform: scale(1.03);
+    background-color: #fdf5f9;
 }
 
-.statement-card.correct {
-    background-color: #ffcdd2;
-    color: #c62828;
+.statement-card:focus-visible {
+    outline: 3px solid #A84F7A;
+    outline-offset: 2px;
 }
 
-.statement-card.wrong {
-    background-color: #c8e6c9;
-    color: #2e7d32;
+.statement-card:disabled {
+    cursor: default;
 }
 
-.overlay-text {
-    position: absolute;
-    top: 50%;
-    left: 50%;
-    transform: translate(-50%, -50%);
-    font-size: 32px;
+/* Revealed answers: the goal is green, the facts are grey,
+   and a wrong pick is outlined in red. */
+.statement-card.is-goal {
+    background-color: #e3f4e4;
+    border-color: #2e7d32;
+    color: #1b5e20;
+}
+
+.statement-card.is-fact {
+    color: #555;
+}
+
+.statement-card.picked-wrong {
+    background-color: #fde8e8;
+    border-color: #c62828;
+    color: #8e1c1c;
+}
+
+.statement-label {
+    display: block;
+    margin-top: 6px;
+    font-size: 15px;
     font-weight: bold;
-    color: #ffffff;
-    text-shadow: 1px 1px 4px rgba(0, 0, 0, 0.6);
-    pointer-events: none;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+}
+
+.game-result {
+    margin-top: 24px;
+    min-height: 100px;
+}
+
+.game-result p {
+    font-size: 20px;
+    font-weight: bold;
+    margin-bottom: 12px;
+}
+
+.game-result .win {
+    color: #1b5e20;
+}
+
+.game-result .lose {
+    color: #8e1c1c;
+}
+
+.next-round {
+    font: inherit;
+    font-size: 18px;
+    font-weight: bold;
+    padding: 0.5em 1.25em;
+    border: 2px solid #A84F7A;
+    border-radius: 8px;
+    background: white;
+    color: #A84F7A;
+    cursor: pointer;
+}
+
+.next-round:hover,
+.next-round:focus-visible {
+    background: #A84F7A;
+    color: white;
 }

@@ -3,7 +3,7 @@ export type Statement = {
     type: 'truth' | 'goal';
 };
 
-const statementsList = [
+const statementsList: Statement[] = [
     { text: "I managed an ice cream company and invented a flavor called 'The Elvis.'", type: 'truth' },
     { text: "I have a rare genetic condition known as KT Syndrome.", type: 'truth' },
     { text: "I lived in a retrofitted van for an entire summer.", type: 'truth' },

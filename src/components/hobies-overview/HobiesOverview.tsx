@@ -3,8 +3,7 @@ import React from 'react';
 function HobbiesOverview() {
     return (
         <div className="container pad-bottom">
-            <div className='column'>
-                {/* <h3>Hobbies:</h3> */}
+            <ul className='column'>
                 <li>My main focus is{' '}
                     <a
                         href="https://tryme.games"
@@ -30,8 +29,8 @@ function HobbiesOverview() {
                 <li>
                     I volunteer every week.
                 </li>
-            </div>
-            <div className='column'>
+            </ul>
+            <ul className='column'>
                 <li>I read extensively about STEM.</li>
                 <li>I love{' '}
                     <a
@@ -45,7 +44,7 @@ function HobbiesOverview() {
                 <li>I play a lot of SNES, esp Dr. Mario.</li>
                 <li>I watched most HBO shows.</li>
                 <li>I should have a PhD in cartoons.</li>
-            </div>
+            </ul>
         </div>
     );
 }

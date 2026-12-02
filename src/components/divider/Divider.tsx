@@ -8,9 +8,9 @@ function Divider({ children }: DividerProps) {
     return (
         <div className="container">
             <div className="border" />
-            <span className="divider-text">
+            <h2 className="divider-text">
                 {children}
-            </span>
+            </h2>
             <div className="border" />
         </div>
     );
