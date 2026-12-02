@@ -14,7 +14,7 @@ function HobbiesOverview() {
                     </a>
                     &nbsp;
                 </li>
-                <li>I write about everything on my blog,{' '}
+                <li>I blog at{' '}
                     <a
                         href="https://kingchill.com/"
                         className='link-text bold'
