@@ -150,8 +150,9 @@ h3 {
   text-decoration: underline;
 }
 
-.description {
-  margin: 1.5em 0 2em;
+/* Extra class beats the timeline library's own `.vertical-timeline-element-content p` margin. */
+.vertical-timeline-element-content .description {
+  margin: 1em 0 1.25em;
   font-size: 18px;
 }
 
@@ -241,8 +242,8 @@ ul.column {
     padding: 1em 1.1em !important;
   }
 
-  .description {
-    margin: 0.75em 0 1.25em;
+  .vertical-timeline-element-content .description {
+    margin: 0.75em 0 1em;
     font-size: 16px;
   }
 
