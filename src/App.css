@@ -21,17 +21,38 @@ nav.navbar {
 }
 
 
+/* Projects dropdown, styled like the KingChill.com tabs:
+   cream fill, soft gold border, dark brown text, hot-pink accent. */
 .navbar .dropdown-toggle {
   display: inline-flex;
   align-items: center;
-  justify-content: space-between;
-  gap: 0.5rem;
-  padding: 0.5rem 1rem;
+  justify-content: center;
+  gap: 0.6rem;
+  padding: 0.45rem 1rem;
+  background-color: #F3E2B3;
+  border: 1px solid #D4B86A;
+  border-radius: 12px;
+  color: #3A3220;
+  font-weight: 500;
 }
 
+.navbar .dropdown-toggle:hover,
+.navbar .dropdown-toggle:focus-visible,
+.navbar .show > .dropdown-toggle {
+  background-color: #FFFAF0;
+  border-color: #E33B8C;
+  color: #3A3220;
+}
+
+.navbar .dropdown-toggle:focus-visible {
+  box-shadow: 0 0 0 3px rgba(227, 59, 140, 0.3);
+}
+
+/* Label and the hidden longest item share one cell, so the button is as
+   wide as "Wordley Durdley" and "Projects" sits centered in that space. */
 .projects-toggle-label {
   display: inline-grid;
-  text-align: left;
+  text-align: center;
 }
 
 .projects-toggle-label > span {
@@ -45,25 +66,28 @@ nav.navbar {
 /* Menu matches the toggle button's width. */
 .navbar .dropdown-menu {
   min-width: 100%;
-}
-
-
-a.navbar-brand,
-a.nav-link {
-  color: white !important;
-}
-
-/* Dropdown */
-.dropdown-menu,
-.dropdown.show {
-  opacity: 1;
   max-width: 100%;
+  margin-top: 6px;
+  padding: 6px;
+  background-color: #FFFAF0;
+  border: 1px solid #D4B86A;
+  border-radius: 12px;
+  box-shadow: 0 6px 16px rgba(58, 50, 32, 0.12);
 }
 
-a.dropdown-item:hover {
-  background-color: #17a2b8;
-  color: #ffffff;
-  font-weight: bold;
+.navbar .dropdown-item {
+  border-radius: 8px;
+  color: #3A3220;
+}
+
+.navbar a.dropdown-item:hover,
+.navbar a.dropdown-item:focus-visible {
+  background-color: #F3E2B3;
+  color: #3A3220;
+}
+
+.navbar .dropdown-item.disabled {
+  color: #9a917c;
 }
 
 /* Layout helpers */

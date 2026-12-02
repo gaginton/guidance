@@ -9,7 +9,7 @@ function NavbarComponent() {
             <Navbar.Collapse id="navbarScroll">
 
                 <Nav className="mr-auto">
-                    <DropdownButton variant="info" id="dropdown-basic" title={
+                    <DropdownButton variant="none" id="dropdown-basic" title={
                         // The hidden longest item name makes the button exactly as wide as the menu.
                         <span className="projects-toggle-label">
                             <span>Projects</span>
